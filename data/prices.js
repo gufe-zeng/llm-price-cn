@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-11-30T18:57:03+08:00",
+  "generatedAt": "2026-12-01T07:54:57+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -18,8 +18,8 @@ window.PRICE_DATA = {
       "unitRows": 0
     },
     {
-      "provider": "<lambda>",
-      "status": "ERROR: HTTP Error 504: Gateway Time-out",
+      "provider": "阿里云百炼",
+      "status": "complete-machine-readable",
       "tokenRows": 0,
       "unitRows": 0
     },
