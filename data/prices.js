@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-01T07:54:57+08:00",
+  "generatedAt": "2026-12-03T23:12:18+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -26,7 +26,7 @@ window.PRICE_DATA = {
     {
       "provider": "百度千帆",
       "status": "complete-machine-readable",
-      "tokenRows": 42,
+      "tokenRows": 39,
       "unitRows": 0
     },
     {
@@ -395,48 +395,6 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-glm-5-1-token-0-32k-6-0-24-0-1-3-5356fe0d1307",
-      "provider": "百度千帆",
-      "platform": "官方 API - 在线推理",
-      "model": "GLM-5.1",
-      "category": "GLM-5.1",
-      "currency": "CNY",
-      "input": 6.0,
-      "output": 24.0,
-      "cacheHit": 1.3,
-      "condition": "输入Token数：[0,32k)",
-      "context": "",
-      "status": "官方收录",
-      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-      "notes": "",
-      "tags": [
-        "官方 API",
-        "官方表格全量"
-      ],
-      "confidence": "official-table"
-    },
-    {
-      "id": "api-glm-5-1-token-32k-200k-8-0-28-0-2-0-bffe2c90dedc",
-      "provider": "百度千帆",
-      "platform": "官方 API - 在线推理",
-      "model": "GLM-5.1",
-      "category": "GLM-5.1",
-      "currency": "CNY",
-      "input": 8.0,
-      "output": 28.0,
-      "cacheHit": 2.0,
-      "condition": "输入Token数：（32k，200k]",
-      "context": "",
-      "status": "官方收录",
-      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-      "notes": "",
-      "tags": [
-        "官方 API",
-        "官方表格全量"
-      ],
-      "confidence": "official-table"
-    },
-    {
       "id": "api-glm-5-2-8-0-28-0-2-0-75eda7a658e6",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
@@ -500,13 +458,13 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-glm-5-3-flash-none-2-8-0-23-8b033077c976",
+      "id": "api-glm-5-3-flash-0-8-2-8-0-23-a771184918e8",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "GLM-5.3-Flash",
       "category": "GLM-5.3-Flash",
       "currency": "CNY",
-      "input": null,
+      "input": 0.8,
       "output": 2.8,
       "cacheHit": 0.23,
       "condition": "无阶梯计价",
@@ -521,37 +479,16 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-glm-5-token-0-32k-4-0-18-0-1-0-d5bcfb5ac0e3",
+      "id": "api-glm-5-4-none-28-0-2-0-35d31c25efef",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
-      "model": "GLM-5（即将下线）",
-      "category": "GLM-5",
+      "model": "GLM-5.4",
+      "category": "GLM-5.4",
       "currency": "CNY",
-      "input": 4.0,
-      "output": 18.0,
-      "cacheHit": 1.0,
-      "condition": "输入Token数：[0,32k)",
-      "context": "",
-      "status": "官方收录",
-      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-      "notes": "",
-      "tags": [
-        "官方 API",
-        "官方表格全量"
-      ],
-      "confidence": "official-table"
-    },
-    {
-      "id": "api-glm-5-token-32k-200k-6-0-22-0-1-5-3bd38c98abc8",
-      "provider": "百度千帆",
-      "platform": "官方 API - 在线推理",
-      "model": "GLM-5（即将下线）",
-      "category": "GLM-5",
-      "currency": "CNY",
-      "input": 6.0,
-      "output": 22.0,
-      "cacheHit": 1.5,
-      "condition": "输入Token数：（32k，200k]",
+      "input": null,
+      "output": 28.0,
+      "cacheHit": 2.0,
+      "condition": "无阶梯计价",
       "context": "",
       "status": "官方收录",
       "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
