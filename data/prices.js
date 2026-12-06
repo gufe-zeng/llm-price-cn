@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-06T22:38:48+08:00",
+  "generatedAt": "2026-12-07T06:12:43+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -36,8 +36,8 @@ window.PRICE_DATA = {
       "unitRows": 7
     },
     {
-      "provider": "<lambda>",
-      "status": "ERROR: The read operation timed out",
+      "provider": "月之暗面 Kimi",
+      "status": "homepage-current-models",
       "tokenRows": 0,
       "unitRows": 0
     },
