@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-07T22:35:11+08:00",
+  "generatedAt": "2026-12-08T11:57:22+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -26,7 +26,7 @@ window.PRICE_DATA = {
     {
       "provider": "百度千帆",
       "status": "complete-machine-readable",
-      "tokenRows": 38,
+      "tokenRows": 39,
       "unitRows": 0
     },
     {
@@ -789,6 +789,26 @@ window.PRICE_DATA = {
       "input": 1.2,
       "output": 7.2,
       "condition": "输入Token数：[0,128k]",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-unlimited-svg-none-8-0-none-3b0880838233",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "Unlimited-SVG",
+      "category": "Unlimited-SVG",
+      "currency": "CNY",
+      "input": null,
+      "output": 8.0,
+      "condition": "无阶梯计价",
       "context": "",
       "status": "官方收录",
       "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
