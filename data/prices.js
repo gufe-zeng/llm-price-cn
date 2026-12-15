@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-11T18:01:15+08:00",
+  "generatedAt": "2026-12-15T18:55:52+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -26,7 +26,7 @@ window.PRICE_DATA = {
     {
       "provider": "百度千帆",
       "status": "complete-machine-readable",
-      "tokenRows": 39,
+      "tokenRows": 42,
       "unitRows": 0
     },
     {
@@ -125,15 +125,36 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-pro-0813-22-00-8-00-none-13500-0-84e5c14137af",
+      "id": "api-deepseek-v4-pro-12000-0-24000-0-1000-0-2d8f7d5fcf89",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
-      "model": "DeepSeek-V4-Pro-0813",
+      "model": "DeepSeek-V4-Pro）",
       "category": "DeepSeek-V4-Pro",
       "currency": "CNY",
+      "input": 12000.0,
+      "output": 24000.0,
+      "cacheHit": 1000.0,
+      "condition": "无阶梯计价",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-22-00-8-00-none-4000-0-2-2b59b1985c52",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
       "input": null,
-      "output": 13500.0,
-      "cacheHit": 150.0,
+      "output": 4000.0,
+      "cacheHit": 20.0,
       "condition": "空闲时段：22:00-次日8:00",
       "context": "",
       "status": "官方收录",
@@ -146,37 +167,16 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-pro-0813-8-00-22-00-none-27000-0-538514da9420",
+      "id": "api-deepseek-v4-1-flash-8-00-22-00-none-8000-0-4-ffe303c423e3",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
-      "model": "DeepSeek-V4-Pro-0813",
-      "category": "DeepSeek-V4-Pro",
+      "model": "DeepSeek-V4.1-Flash",
+      "category": "DeepSeek-V4.1-Flash",
       "currency": "CNY",
       "input": null,
-      "output": 27000.0,
-      "cacheHit": 300.0,
+      "output": 8000.0,
+      "cacheHit": 40.0,
       "condition": "高峰时段：8:00-22:00",
-      "context": "",
-      "status": "官方收录",
-      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
-      "notes": "",
-      "tags": [
-        "官方 API",
-        "官方表格全量"
-      ],
-      "confidence": "official-table"
-    },
-    {
-      "id": "api-deepseek-v4-pro-12000-0-24000-0-1000-0-2d8f7d5fcf89",
-      "provider": "百度千帆",
-      "platform": "官方 API - 在线推理",
-      "model": "DeepSeek-V4-Pro）",
-      "category": "DeepSeek-V4-Pro",
-      "currency": "CNY",
-      "input": 12000.0,
-      "output": 24000.0,
-      "cacheHit": 1000.0,
-      "condition": "无阶梯计价",
       "context": "",
       "status": "官方收录",
       "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
@@ -219,6 +219,68 @@ window.PRICE_DATA = {
       "output": 8000.0,
       "cacheHit": 40.0,
       "condition": "高峰时段：8:00-22:00",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-1214-none-4000-0-20-0-411795571817",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
+      "input": null,
+      "output": 4000.0,
+      "cacheHit": 20.0,
+      "condition": "空闲时段：高峰时段外其他时段，含法定节假日",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-1214-8-00-22-00-2000-0-n-f43e94a3a6af",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
+      "input": 2000.0,
+      "output": null,
+      "condition": "高峰时段：8:00-22:00",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-1214-9-00-12-00-14-00-18-b71bf6203c49",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
+      "input": null,
+      "output": 8000.0,
+      "cacheHit": 40.0,
+      "condition": "高峰时段：工作日9:00-12:00、14:00-18:00",
       "context": "",
       "status": "官方收录",
       "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
