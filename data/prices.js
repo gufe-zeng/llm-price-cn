@@ -1,14 +1,14 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-21T05:50:46+08:00",
+  "generatedAt": "2026-12-21T08:53:06+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
   },
   "coverage": [
     {
-      "provider": "<lambda>",
-      "status": "ERROR: HTTP Error 522: Connection Timeout with Origin Server",
-      "tokenRows": 0,
+      "provider": "DeepSeek",
+      "status": "complete",
+      "tokenRows": 2,
       "unitRows": 0
     },
     {
@@ -64,6 +64,46 @@ window.PRICE_DATA = {
     }
   ],
   "records": [
+    {
+      "id": "deepseek-api-model-openai-anthropic-api-none-non-8ccd2c8f1843",
+      "provider": "DeepSeek",
+      "platform": "官方 API",
+      "model": "MODEL",
+      "category": "文本/推理",
+      "currency": "USD",
+      "input": null,
+      "output": null,
+      "condition": "官方 OpenAI/Anthropic 兼容 API",
+      "context": "CONTEXT LENGTH context",
+      "status": "官方收录",
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "缓存"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "deepseek-api-deepseek-flash-1-openai-anthropic-a-9a64d1749e16",
+      "provider": "DeepSeek",
+      "platform": "官方 API",
+      "model": "deepseek-flash(1)",
+      "category": "文本/推理",
+      "currency": "USD",
+      "input": null,
+      "output": null,
+      "condition": "官方 OpenAI/Anthropic 兼容 API",
+      "context": "1M context",
+      "status": "官方收录",
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "缓存"
+      ],
+      "confidence": "official-table"
+    },
     {
       "id": "api-deepseek-ocr-300-0-1200-0-none-3e279e997319",
       "provider": "百度千帆",
