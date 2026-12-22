@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-  "generatedAt": "2026-12-22T12:02:04+08:00",
+  "generatedAt": "2026-12-22T19:55:35+08:00",
   "currencyRates": {
     "USD_CNY": 7.12,
     "note": "用于页面横向估算，最终以官方结算货币为准"
@@ -26,7 +26,7 @@ window.PRICE_DATA = {
     {
       "provider": "百度千帆",
       "status": "complete-machine-readable",
-      "tokenRows": 39,
+      "tokenRows": 43,
       "unitRows": 0
     },
     {
@@ -125,10 +125,10 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-pro-12000-0-24000-0-1000-0-2d8f7d5fcf89",
+      "id": "api-deepseek-v4-pro-12000-0-24000-0-1000-0-9b001f585673",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
-      "model": "DeepSeek-V4-Pro）",
+      "model": "DeepSeek-V4-Pro",
       "category": "DeepSeek-V4-Pro",
       "currency": "CNY",
       "input": 12000.0,
@@ -146,13 +146,55 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-1-flash-22-00-8-00-none-4000-0-2-2b59b1985c52",
+      "id": "api-deepseek-v4-pro-0813-22-00-8-00-4500-0-13500-8aafe2fab77c",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4-Pro-0813",
+      "category": "DeepSeek-V4-Pro",
+      "currency": "CNY",
+      "input": 4500.0,
+      "output": 13500.0,
+      "cacheHit": 150.0,
+      "condition": "空闲时段：22:00-次日8:00",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-pro-0813-8-00-22-00-9000-0-27000-509c966835ec",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4-Pro-0813",
+      "category": "DeepSeek-V4-Pro",
+      "currency": "CNY",
+      "input": 9000.0,
+      "output": 27000.0,
+      "cacheHit": 300.0,
+      "condition": "高峰时段：8:00-22:00",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-22-00-8-00-1000-0-4000-0-1a91c8ad56e7",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "DeepSeek-V4.1-Flash",
       "category": "DeepSeek-V4.1-Flash",
       "currency": "CNY",
-      "input": null,
+      "input": 1000.0,
       "output": 4000.0,
       "cacheHit": 20.0,
       "condition": "空闲时段：22:00-次日8:00",
@@ -167,13 +209,13 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-1-flash-8-00-22-00-none-8000-0-4-ffe303c423e3",
+      "id": "api-deepseek-v4-1-flash-8-00-22-00-2000-0-8000-0-d2d724e9ef6c",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "DeepSeek-V4.1-Flash",
       "category": "DeepSeek-V4.1-Flash",
       "currency": "CNY",
-      "input": null,
+      "input": 2000.0,
       "output": 8000.0,
       "cacheHit": 40.0,
       "condition": "高峰时段：8:00-22:00",
@@ -188,13 +230,13 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-deepseek-v4-1-flash-1017-22-00-8-00-none-400-971cb32c8443",
+      "id": "api-deepseek-v4-1-flash-1017-22-00-8-00-1000-0-4-25e6147fd18c",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "DeepSeek-V4.1-Flash-1017",
       "category": "DeepSeek-V4.1-Flash",
       "currency": "CNY",
-      "input": null,
+      "input": 1000.0,
       "output": 4000.0,
       "cacheHit": 20.0,
       "condition": "空闲时段：22:00-次日8:00",
@@ -219,6 +261,48 @@ window.PRICE_DATA = {
       "output": 8000.0,
       "cacheHit": 40.0,
       "condition": "高峰时段：8:00-22:00",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-1214-1000-0-4000-0-20-0-e5422ebf7f63",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
+      "input": 1000.0,
+      "output": 4000.0,
+      "cacheHit": 20.0,
+      "condition": "空闲时段：高峰时段外其他时段，含法定节假日",
+      "context": "",
+      "status": "官方收录",
+      "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "notes": "",
+      "tags": [
+        "官方 API",
+        "官方表格全量"
+      ],
+      "confidence": "official-table"
+    },
+    {
+      "id": "api-deepseek-v4-1-flash-1214-9-00-12-00-14-00-18-2a709b0b8c02",
+      "provider": "百度千帆",
+      "platform": "官方 API - 在线推理",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "category": "DeepSeek-V4.1-Flash",
+      "currency": "CNY",
+      "input": 2000.0,
+      "output": 8000.0,
+      "cacheHit": 40.0,
+      "condition": "高峰时段：工作日9:00-12:00、14:00-18:00",
       "context": "",
       "status": "官方收录",
       "sourceUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
@@ -437,13 +521,13 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-glm-5-4-none-28000-0-2000-0-1cb2962e11e4",
+      "id": "api-glm-5-4-8000-0-28000-0-2000-0-8ff12a9ef6b4",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "GLM-5.4",
       "category": "GLM-5.4",
       "currency": "CNY",
-      "input": null,
+      "input": 8000.0,
       "output": 28000.0,
       "cacheHit": 2000.0,
       "condition": "无阶梯计价",
@@ -800,13 +884,13 @@ window.PRICE_DATA = {
       "confidence": "official-table"
     },
     {
-      "id": "api-unlimited-svg-none-8000-0-none-0729bcf33289",
+      "id": "api-unlimited-svg-2000-0-8000-0-none-3c539b399f4d",
       "provider": "百度千帆",
       "platform": "官方 API - 在线推理",
       "model": "Unlimited-SVG",
       "category": "Unlimited-SVG",
       "currency": "CNY",
-      "input": null,
+      "input": 2000.0,
       "output": 8000.0,
       "condition": "无阶梯计价",
       "context": "",
